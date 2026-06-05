@@ -1,0 +1,66 @@
+============================================================
+  AQuant 全系统检查
+============================================================
+
+[1/5] 模块导入检查
+  OK  AQuant.config
+  OK  AQuant.utils.helpers
+  OK  AQuant.data.cleaner
+  OK  AQuant.data.cache
+  OK  AQuant.data.fetcher
+  OK  AQuant.data
+  OK  AQuant.indicators.trend
+  OK  AQuant.indicators.momentum
+  OK  AQuant.indicators.volatility
+  OK  AQuant.indicators.volume
+  OK  AQuant.indicators.composite
+  OK  AQuant.indicators
+  OK  AQuant.strategy.base
+  OK  AQuant.strategy.ma_cross
+  OK  AQuant.strategy.macd_strategy
+  OK  AQuant.strategy.mean_reversion
+  OK  AQuant.strategy.momentum_break
+  OK  AQuant.strategy
+  OK  AQuant.backtest.risk
+  OK  AQuant.backtest.engine
+  OK  AQuant.backtest.report
+  OK  AQuant.backtest
+  OK  AQuant
+
+[2/5] 数据获取测试 (6只股票)
+  OK  600519 贵州茅台: 483条, 1186~1673
+  OK  002594 比亚迪: 483条, 74~134
+  OK  300750 宁德时代: 483条, 155~460
+  OK  601318 中国平安: 483条, 36~74
+  OK  000858 五粮液: 483条, 81~156
+  OK  688981 中芯国际: 477条, 42~156
+
+[3/5] 策略信号生成测试
+  OK  ma_cross: 20 buy, 20 sell
+  OK  macd: 22 buy, 33 sell
+  OK  mean_rev: 82 buy, 252 sell
+  OK  momentum: 13 buy, 310 sell
+
+[4/5] 回测测试 (4策略)
+  OK  ma_cross: 收益=-22.46%, 夏普=-1.15, 交易=40次
+  OK  macd: 收益=+1.78%, 夏普=0.13, 交易=44次
+  OK  mean_rev: 收益=+0.21%, 夏普=0.07, 交易=42次
+  OK  momentum: 收益=-12.83%, 夏普=-0.48, 交易=16次
+
+[5/5] 报告字段完整性
+  OK  初始资金: 100.00万
+  OK  最终资产: 101.78万
+  OK  总收益率: +1.78%
+  OK  年化收益率: +0.77%
+  OK  夏普比率: 0.13
+  OK  最大回撤: -14.94%
+  OK  Calmar比率: 0.05
+  OK  交易次数: 44
+  OK  胜率: +36.36%
+  OK  平均盈利: +6.51%
+  OK  平均亏损: -2.71%
+  OK  回测天数: 581
+
+============================================================
+  ALL PASS - 系统完好
+============================================================

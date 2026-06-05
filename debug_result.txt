@@ -1,0 +1,12 @@
+Signal counts: {0: 541, 1: 20, -1: 20}
+Signal sum: 0
+NaN rows: 0
+ma5 non-null: 577
+ma20 non-null: 562
+
+Last 10 rows:
+  date: [Timestamp('2026-05-19 00:00:00'), Timestamp('2026-05-20 00:00:00'), Timestamp('2026-05-21 00:00:00'), Timestamp('2026-05-22 00:00:00'), Timestamp('2026-05-25 00:00:00'), Timestamp('2026-05-26 00:00:00'), Timestamp('2026-05-27 00:00:00'), Timestamp('2026-05-28 00:00:00'), Timestamp('2026-05-29 00:00:00'), Timestamp('2026-06-01 00:00:00')]
+  close: [1324.3, 1315.0, 1311.0, 1290.2, 1285.88, 1273.38, 1303.0, 1275.98, 1326.0, 1309.6]
+  signal: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+Buy rows: 20, Sell rows: 20
